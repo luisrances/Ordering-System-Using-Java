@@ -1,0 +1,237 @@
+======================================================================
+			   May/31/2023 04:26 AM
+name    :francis luis rances
+contact :0909090
+address :pasig city
+
+ORDER NAME                              QUANTITY        PRICE
+Top Breed Adult              		1		102.0
+Pedigree Adult               		1		162.0
+Pedigree Pro High Protein    		1		224.0
+Pedigree Puppy               		1		195.0
+PowerDog Adult Lamb          		1		164.0
+Derby Prime Chunks Real Beef 		1		125.0
+Araton Dog Food Junior       		1		179.0
+Sul Re Gae Chicken Flavor    		1		115.0
+Micro/SmaII SW (1000 pcs.)   		1		250.0
+Medium sw (1000 pcs.)        		1		300.0
+Large SW (1000 pcs.)         		1		350.0
+jumbo sw (1000 pcs.)         		1		400.0
+SW any sizes (per piece)     		1		0.5
+Dubia Sub-Adults             		1		500.0
+Dubia colony                 		1		5.0
+Madagascar Hissing Cockroach 		1		40.0
+Dixie Tuna Flavor            		1		160.0
+Meow Mix Original Choice     		1		176.0
+Azoi Cat Pure Organic Food   		1		190.0
+Pet Plus Feline Gourmet      		1		79.0
+PowerCat Fresh Ocean Tuna    		1		220.0
+Cat Food for Kitten          		1		156.0
+Country Value Cat Food       		1		130.0
+Meow Mix Original Choice     		2		352.0
+
+HERE IS YOUR DUE:						4574.5
+======================================================================
+
+======================================================================
+			   June/02/2023 12:30 AM
+name    :asd
+contact :asd
+address :asd
+
+ORDER NAME                              QUANTITY        PRICE
+Medium sw (1000 pcs.)        		1		300.0
+
+HERE IS YOUR DUE:						300.0
+======================================================================
+
+======================================================================
+			   June/03/2023 11:54 PM
+name    :jull
+contact :090909
+address :pasig
+
+ORDER NAME                              QUANTITY        PRICE
+Top Breed Adult              		103		10506.0
+Dubia colony                 		45		225.0
+Country Value Cat Food       		21		2730.0
+PowerCat Fresh Ocean Tuna    		1		220.0
+
+HERE IS YOUR DUE:						13681.0
+======================================================================
+
+======================================================================
+			   June/07/2023 08:25 PM
+name    :asd
+contact :asd
+address :asd
+
+ORDER NAME                              QUANTITY        PRICE
+Micro/SmaII SW (1000 pcs.)   		1		250.0
+
+HERE IS YOUR DUE:						250.0
+======================================================================
+
+======================================================================
+			   June/08/2023 10:39 PM
+name    :asd
+contact :11111111111
+address :sad
+
+ORDER NAME                              QUANTITY        PRICE
+Dixie Tuna Flavor            		1		160.0
+
+HERE IS YOUR DUE:						160.0
+======================================================================
+
+======================================================================
+			   June/09/2023 12:47 AM
+name    :asd
+contact :11111111111
+address :asd
+
+ORDER NAME                              QUANTITY        PRICE
+Dixie Tuna Flavor            		1		160.0
+
+HERE IS YOUR DUE:						160.0
+======================================================================
+
+======================================================================
+			   June/09/2023 12:52 AM
+name    :asd
+contact :11111111111
+address :asd
+
+ORDER NAME                              QUANTITY        PRICE
+Azoi Cat Pure Organic Food   		1		190.0
+
+HERE IS YOUR DUE:						190.0
+======================================================================
+
+======================================================================
+			   June/09/2023 01:15 AM
+name    :di ko kilala
+contact :11111111111
+address :pasig
+
+ORDER NAME                              QUANTITY        PRICE
+Araton Dog Food Junior       		1		179.0
+
+HERE IS YOUR DUE:						179.0
+======================================================================
+
+======================================================================
+			   June/09/2023 01:23 AM
+name    :asd
+contact :11111111111
+address :sad
+
+ORDER NAME                              QUANTITY        PRICE
+Top Breed Adult              		10		1020.0
+Pedigree Adult               		1		162.0
+
+HERE IS YOUR DUE:						1182.0
+======================================================================
+
+======================================================================
+			   June/09/2023 01:51 AM
+name    :asd
+contact :11111111111
+address :asd
+
+ORDER NAME                              QUANTITY        PRICE
+Top Breed Adult              		10		1020.0
+Pedigree Adult               		1		162.0
+
+HERE IS YOUR DUE:						1182.0
+======================================================================
+
+======================================================================
+			   June/09/2023 01:52 AM
+name    :asd
+contact :11111111111
+address :asd
+
+ORDER NAME                              QUANTITY        PRICE
+Top Breed Adult              		10		1020.0
+Pedigree Adult               		9		162.0
+
+HERE IS YOUR DUE:						3660.0
+======================================================================
+
+======================================================================
+			   June/09/2023 01:55 AM
+name    :asd
+contact :11111111111
+address :sad
+
+ORDER NAME                              QUANTITY        PRICE
+Top Breed Adult              		1		102.0
+
+HERE IS YOUR DUE:						102.0
+======================================================================
+
+======================================================================
+			   June/09/2023 01:56 AM
+name    :luis
+contact :11111111111
+address :asd
+
+ORDER NAME                              QUANTITY        PRICE
+Top Breed Adult              		1		102.0
+Pedigree Adult               		1		162.0
+
+HERE IS YOUR DUE:						366.0
+======================================================================
+
+======================================================================
+			   June/09/2023 02:04 AM
+name    :asd
+contact :11111111111
+address :asd
+
+ORDER NAME                              QUANTITY        PRICE
+Top Breed Adult              		10		1020.0
+Micro/SmaII SW (1000 pcs.)   		10		2500.0
+Dixie Tuna Flavor            		10		1600.0
+Pedigree Adult               		10		1620.0
+
+HERE IS YOUR DUE:						6740.0
+======================================================================
+
+======================================================================
+			   June/09/2023 02:06 AM
+name    :asd
+contact :11111111111
+address :asd
+
+ORDER NAME                              QUANTITY        PRICE
+Top Breed Adult              		100		1020.0
+Micro/SmaII SW (1000 pcs.)   		10		2500.0
+
+HERE IS YOUR DUE:						19440.0
+======================================================================
+
+======================================================================
+			   June/10/2023 10:34 PM
+name    :asd
+contact :11111111111
+address :asd
+
+ORDER NAME                              QUANTITY        PRICE
+Sul Re Gae Chicken Flavor    		100		11500.0
+
+HERE IS YOUR DUE:						11500.0
+======================================================================
+
+======================================================================
+			   June/11/2023 01:24 AM
+name    :luis rances
+contact :09090909090
+address :psig city
+
+ORDER NAME                              QUANTITY        PRICE
+PowerCat Fresh Ocean Tuna    		10		2200.0
+
+HERE IS YOUR DUE:						2200.0
+======================================================================
